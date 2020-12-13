@@ -24,20 +24,23 @@ Da eseguire appena arrivati sul posto:
 
 2. Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione sia la seguente:
 
->IP: >192.168.0.100
->Subnet Mask: >255.255.192.0
->Gateway: >192.168.0.1
+> IP: 192.168.0.100
+
+> Subnet Mask: 255.255.192.0
+
+> Gateway: 192.168.0.1
 
 3. Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato correttamente. Ci dovranno essere le due righe:
 
 `export ROS_MASTER_URI=http://192.168.0.100:11311`
+
 `export ROS_IP=192.168.0.100`
 
 4. Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
 
 5. Aprire terminale (ctrl + alt + t) e digitare:
 
-`roslaunch state_machine sm_startup.launch use_local_joy:=true`
+`$ roslaunch state_machine sm_startup.launch use_local_joy:=true`
 
 6. Provare le funzionalità di base.
 
