@@ -1,5 +1,7 @@
 # Check dopo trasporto
 
+***
+
 ## Hardware ##
 
 Da eseguire appena arrivati sul posto:
@@ -17,6 +19,9 @@ Da eseguire appena arrivati sul posto:
 6. Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
 
 7. Controllare che i driver siano accesi (luce verde fissa).
+
+
+***
 
 ## Configurazione PC ##
 
@@ -42,6 +47,22 @@ Da eseguire appena arrivati sul posto:
 
 `$ roslaunch state_machine sm_startup.launch use_local_joy:=true`
 
-6. Provare le funzionalità di base.
+Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
+
+6. Provare le funzionalità di base:
+
+> **Tasto L1**: Abilita / Disabilita il robot
+
+> **Tasto R1**: Modifica la modalità di guida del robot abilitato da **Joystick** (manuale) ad **Auto** (automatico) e viceversa. Verificare che l'output del terminale sia coerente.
+
+> **Tasto Y / Triangle**: accende / spegne le **lampade**. Se il robot è in stato Disabled non funziona.
+
+> **Levetta sinistra**: Movimento di **traslazione** del robot (in stato Joystick).
+
+> **Levetta destra**: Movimento di **rotazione in place** del robot (in stato Joystick, asse left/right).
+
+7. Verificato che tutto funzioni, abbattere il terminale (ctrl + C) e spegnere il PC. Spegnere il robot dall'interruttore generale.
+
+***
 
 # Montaggio
