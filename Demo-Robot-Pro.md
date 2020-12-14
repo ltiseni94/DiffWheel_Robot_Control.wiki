@@ -20,7 +20,7 @@
 
 ***
 
-## 1. Hardware ##
+## Hardware
 
 Da eseguire appena arrivati sul posto:
 
@@ -54,13 +54,13 @@ Controllare che i driver siano accesi (luce verde fissa).
 
 ***
 
-## 2. Configurazione PC e funzionalità di base
+## Configurazione PC e funzionalità di base
 
 ### 1. Collegare ricevitore per mouse e tastiera wireless.
 
 ### 2. Ethernet Connection
 
-Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione sia la seguente:
+Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione (Manual) sia la seguente:
 
 > IP: 192.168.0.100
 
@@ -110,7 +110,7 @@ Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chi
 
 # Montaggio
 
-## 1. Lampade
+## Lampade
 
 ### 1. Rimuovere il minijumper
 
@@ -160,7 +160,7 @@ _NB: Assicurarsi che il dado sia abbastanza lontano dal profilato così da poter
 
 Controllare che lo switch lampade sia circa vicino all'interruttore generale, a penzoloni.
 
-## 2. Copertura
+## Copertura
 
 ### 1. Sollevare la cover 
 Sollevare la cover e farla passare attraverso la piastra superiore delle lampade. Basta inclinare.
@@ -183,4 +183,101 @@ Se la quarta vite non si riesce a collegare non importa.
 
 ***
 
-# 
+# Start the demo!
+
+## Preliminary Checks
+
+### 1. Power ON
+
+### 2. Check Ethernet
+
+Ricontrollare che la rete sia connessa dai settings di Ubuntu perché il cavo di alimentazione router è difettoso.
+
+### 3. Ping MCU
+
+Aprire terminale (ctrl + alt + T) e digitare:
+
+`$ ping 192.168.0.10`
+
+_NB: Se non funziona chiamare._
+
+## Robot Code
+
+### 1. Aprire terminale
+
+Aprire il terminale e preparare 5 finestre. Se siete in Terminator basta fare right click e premere "split horizontally" o "split vertically" per dividere un terminale in due terminali.
+
+### 2. Roslaunch
+
+Eseguire i launch files in quest'ordine, uno su ciascun terminale:
+
+1. `roslaunch state_machine sm_startup.launch`
+
+2. `roslaunch mastermind 0_main.launch`
+
+3. `roslaunch mastermind 4_rtabmap.launch`
+
+Funzionamento standard: SLAM. Argomenti opzionali: 
+
+- "save_map:=true" la mappa costruita viene salvata in locale. 
+
+- "localization:=true" usa la mappa salvata per localizzarsi e non ne costruisce una nuova.
+
+4. `roslaunch mastermind 7_obstacle_detection.launch`
+
+5. `roslaunch navigator manual_nav.launch`
+
+## Remote PC
+
+### 1. Connettersi alla rete: (TBD)
+
+Settare l'indirizzo IP (Manual):
+
+> IP: 192.168.0.120
+
+> Subnet Mask: 255.255.192.0
+
+> Gateway: 192.168.0.1
+
+### 2. Pingare robot
+
+`$ ping 192.168.0.100`
+
+### 3. bashrc
+
+Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì. Se non lo si vede premere ctrl + H). Assicurarsi che in fondo ci siano le due righe:
+
+`export ROS_MASTER_URI=http://192.168.0.100:11311`
+
+`export ROS_IP=192.168.0.120`
+
+### 4. roslaunch
+
+**Collegare il joystick wired**. Aprire il terminale e dividerlo in 3 finestre. Eseguire nell'ordine:
+
+1. `roslaunch labo_pkg joy_setting.launch`
+
+2. `roslaunch labo_pkg rviz.launch`
+
+3. `rostopic echo /state_string`
+
+_NB: l'ultimo mostrerà i cambi di stato del robot ogniqualvolta lo si modifichi con il joystick._
+
+### 5. rviz
+
+Se ci sono problemi con l'interfaccia in rviz chiamare.
+
+### 6. Mappare
+
+Utilizzare il joystick per muovere il robot all'interno dell'ambiente e fare la mappa.
+
+_NB: **L1** abilita, **levette** per muoversi. **Triangle/Y** per provare le lampade_
+
+### 7. Testare movimento auto
+
+1. Mettere il robot in stato **Auto**
+
+_NB: **L1** abilita il robot, **R1** switcha tra manuale (**Joystick**) e automatico (**Auto**)_
+
+2. In rviz selezionare "2D nav goal". Left click sulla mappa per selezionare il punto dove si vuole andare. Tenere premuto left click e muovere il mouse per regolare l'orientazione. Rilasciare per selezionare orientazione.
+
