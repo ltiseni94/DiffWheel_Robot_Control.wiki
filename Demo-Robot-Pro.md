@@ -269,9 +269,9 @@ Funzionamento standard: SLAM. Argomenti opzionali da includere:
 
 _NB: mettere uno spazio dopo ".launch" e scrivere uno o più dei precedenti argomenti, separati da uno spazio._
 
-4. `roslaunch mastermind 7_obstacle_detection.launch`
+4. `$ roslaunch mastermind 7_obstacle_detection.launch`
 
-5. `roslaunch navigator manual_nav.launch`
+5. `$ roslaunch navigator manual_nav.launch`
 
 ***
 
