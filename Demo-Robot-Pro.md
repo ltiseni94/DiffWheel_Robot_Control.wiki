@@ -1,7 +1,5 @@
 # Cosa bisogna portare
 
-* Robot, Copertura, Lampade
-
 * Monitor + Cavo HDMI lungo
 
 * Mouse e Tastiera Wireless
