@@ -249,7 +249,9 @@ _NB: mettere uno spazio dopo ".launch" e scrivere uno o più dei precedenti argo
 
 ***
 
-## Remote PC (Lenovo Legion)
+## Remote PC Code (Lenovo Legion)
+
+Sul Lenovo Legion, eseguire le seguenti operazioni:
 
 ### 1. Connettersi alla rete: (TBD)
 
