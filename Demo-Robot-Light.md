@@ -76,24 +76,23 @@ Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verifi
 
 > Gateway: 192.168.0.1
 
+### 4. Wifi Connection Settings
 
-### 4. Wifi Connection Settings (TBD)
+Controllare connessioni. Dovreste essere connessi a "CovidLight". Verificare che la configurazione (Manual) sia la seguente:
 
-Controllare connessioni. La Wifi Connection dovrebbe essere in funzione. Verificare che la configurazione (Manual) sia la seguente:
+> IP: 10.24.4.100
 
-> IP: 192.168.0.100
+> Subnet Mask: 255.255.255.0
 
-> Subnet Mask: 255.255.192.0
+> Gateway: 10.24.4.1
 
-> Gateway: 192.168.0.1
-
-### 5. bashrc (TBD)
+### 5. bashrc
 
 Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato correttamente. Ci dovranno essere le due righe:
 
-`export ROS_MASTER_URI=http://192.168.0.100:11311`
+`export ROS_MASTER_URI=http://10.24.4.100:11311`
 
-`export ROS_IP=192.168.0.100`
+`export ROS_IP=10.24.4.100`
 
 ### 6. Collegare Joystick wireless
 
@@ -137,33 +136,33 @@ Max dovrebbe sapere come montarlo ;)
 
 Accendere il PC Lenovo Legion ed eseguire queste operazioni:
 
-### 1. Connettersi alla rete: (TBD)
+### 1. Connettersi alla rete "CovidLight"
 
 Settare l'indirizzo IP della wifi connection (Manual):
 
-> IP: 192.168.0.120
+> IP: 10.24.4.120
 
-> Subnet Mask: 255.255.192.0
+> Subnet Mask: 255.255.255.0
 
-> Gateway: 192.168.0.1
+> Gateway: 10.24.4.1
 
-### 2. Pingare robot (TBD)
+### 2. Pingare robot
 
-`$ ping 192.168.0.100`
+`$ ping 10.24.4.100`
 
-### 3. bashrc (TBD)
+### 3. bashrc
 
 Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì. Se non lo si vede premere ctrl + H). Assicurarsi che in fondo ci siano le due righe:
 
-`export ROS_MASTER_URI=http://192.168.0.100:11311`
+`export ROS_MASTER_URI=http://10.24.4.100:11311`
 
-`export ROS_IP=192.168.0.120`
+`export ROS_IP=10.24.4.120`
 
 ### 4. Start Robot Code via ssh
 
 Aprire il terminale e dividerlo in almeno 2 finestre. In una finestra, eseguire:
 
-`$ ssh xavier@192.168.0.100`
+`$ ssh xavier@10.24.4.100`
 
 Mettere la password. Eseguire
 
