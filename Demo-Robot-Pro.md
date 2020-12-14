@@ -36,7 +36,7 @@ Tirare su l'interruttore generale.
 
 ### 3. Check Router
 
-Verificare che il Router sia acceso (vari led bianchi + led arancione in corrispondenza del cavo ethernet bianco che va al microcontrollore). Il cavo di alimentazione è difettoso, fare attenzione.
+Verificare che il Router sia acceso (vari led bianchi + led arancione/bianco in corrispondenza del cavo ethernet bianco che va al microcontrollore). Il cavo di alimentazione è difettoso, fare attenzione.
 
 ### 4. Accendere il PC 
 
@@ -44,7 +44,7 @@ Pigiare il pulsante grigio sotto l'interruttore generale. Verificare che i led d
 
 ### 5. Check Microcontroller
 
-Verificare che il micro stia funzionando: led rosso grande lampeggiante, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
+Verificare che il micro stia funzionando: led rosso grande acceso, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
 
 ### 6. Check Power
 
@@ -58,7 +58,9 @@ Controllare che i driver siano accesi (luce verde fissa).
 
 ## Configurazione PC e funzionalità di base
 
-### 1. Collegare ricevitore per mouse e tastiera wireless.
+### 1. Collegare periferiche
+
+Collegare ricevitore di mouse e tastiera wireless. Se si preferisce, collegare monitor HDMI. La porta HDMI è penzolante vicino all'interruttore generale.
 
 ### 2. Ethernet Connection
 
@@ -84,7 +86,7 @@ Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il 
 
 ### 5. Lanciare il robot
 
-Aprire terminale (ctrl + alt + t) e digitare:
+Aprire terminale (ctrl + alt + T) e digitare:
 
 `$ roslaunch state_machine sm_startup.launch use_local_joy:=true`
 
@@ -197,11 +199,17 @@ Se la quarta vite non si riesce a collegare non importa.
 
 ### 1. Power ON
 
-### 2. Check Ethernet
+### 2. Check Fungo
+
+Il fungo dovrebbe avere un led rosso acceso. Verificare che fungando / sfungando non si spenga il PC.
+
+_NB: Se si spegne il PC, proseguire la demo con robot sfungato. Si potrà azionare il fungo ma in quel caso bisognerà poi rilanciare tutti i processi sul pc a bordo del robot._
+
+### 3. Check Ethernet
 
 Ricontrollare che la rete sia connessa dai settings di Ubuntu perché il cavo di alimentazione router è difettoso.
 
-### 3. Ping MCU
+### 4. Ping MCU
 
 Aprire terminale (ctrl + alt + T) e digitare:
 
@@ -221,17 +229,19 @@ Aprire il terminale e preparare 5 finestre. Se siete in Terminator basta fare ri
 
 Eseguire i launch files in quest'ordine, uno su ciascun terminale:
 
-1. `roslaunch state_machine sm_startup.launch`
+1. `$ roslaunch state_machine sm_startup.launch`
 
-2. `roslaunch mastermind 0_main.launch`
+2. `$ roslaunch mastermind 0_main.launch`
 
-3. `roslaunch mastermind 4_rtabmap.launch`
+3. `$ roslaunch mastermind 4_rtabmap.launch`
 
-Funzionamento standard: SLAM. Argomenti opzionali: 
+Funzionamento standard: SLAM. Argomenti opzionali da includere: 
 
 - "save_map:=true" la mappa costruita viene salvata in locale. 
 
 - "localization:=true" usa la mappa salvata per localizzarsi e non ne costruisce una nuova.
+
+_NB: mettere uno spazio dopo ".launch" e scrivere uno o più dei precedenti argomenti, separati da uno spazio._
 
 4. `roslaunch mastermind 7_obstacle_detection.launch`
 
@@ -267,11 +277,11 @@ Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì.
 
 **Collegare il joystick wired**. Aprire il terminale e dividerlo in 3 finestre. Eseguire nell'ordine:
 
-1. `roslaunch labo_pkg joy_setting.launch`
+1. `$ roslaunch labo_pkg joy_setting.launch`
 
-2. `roslaunch labo_pkg rviz.launch`
+2. `$ roslaunch labo_pkg rviz.launch`
 
-3. `rostopic echo /state_string`
+3. `$ rostopic echo /state_string`
 
 _NB: l'ultimo mostrerà i cambi di stato del robot ogniqualvolta lo si modifichi con il joystick._
 
