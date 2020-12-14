@@ -1,5 +1,21 @@
 ***
 
+# Indice
+
+## 1. [Cosa bisogna portare](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#cosa-bisogna-portare)
+
+## 2. [Check dopo trasporto](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#check-dopo-trasporto)
+
+### 2.1. [Hardware](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#hardware)
+
+### 2.2. [Configurazione PC e funzionalità di base](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#configurazione-pc-e-funzionalit%C3%A0-di-base)
+
+## 3. [Montaggio](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#montaggio)
+
+## 4. [Start the Demo!](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Light#start-the-demo)
+
+***
+
 # Cosa bisogna portare
 
 * Lenovo Legion
@@ -81,7 +97,7 @@ Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato corretta
 
 ### 6. Collegare Joystick wireless
 
-Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
+Collegare il ricevitore per il joystick wireless a una porta USB. Accendere il joystick (tasto centrale).
 
 ### 7. Lanciare il robot
 
@@ -91,7 +107,7 @@ Aprire terminale (ctrl + alt + t) e digitare:
 
 Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
-### 7. Provare le funzionalità di base.
+### 8. Provare le funzionalità di base.
 
 > **Tasto L1**: Abilita / Disabilita il robot
 
@@ -105,7 +121,7 @@ Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
 **NB**: _Se a terminale ci fossero errori (scritte ROSSE) chiamatemi_
 
-Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale.
+Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale. Scollegare il ricevitore del joystick wireless.
 
 ***
 
@@ -119,7 +135,7 @@ Max dovrebbe sapere come montarlo ;)
 
 ***
 
-## Remote PC (Lenovo Legion)
+Accendere il PC Lenovo Legion ed eseguire queste operazioni:
 
 ### 1. Connettersi alla rete: (TBD)
 
