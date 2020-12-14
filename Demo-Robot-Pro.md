@@ -4,15 +4,25 @@
 
 ## 1. [Cosa bisogna portare](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#cosa-bisogna-portare)
 
-### 1.1 []()
-
-### 1.2 []()
-
 ## 2. [Check dopo trasporto](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#check-dopo-trasporto)
+
+### 2.1. [Hardware](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#21-hardware)
+
+### 2.2. [Configurazione PC e funzionalità di base](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#22-configurazione-pc-e-funzionalit%C3%A0-di-base)
 
 ## 3. [Montaggio](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#montaggio)
 
+### 3.1. [Lampade](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#31-lampade)
+
+### 3.2. [Copertura](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#32-copertura)
+
 ## 4. [Start the Demo!](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#start-the-demo)
+
+### 4.1. [Preliminary Checks](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#41-preliminary-checks)
+
+### 4.2. [Robot Code](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#42-robot-code)
+
+### 4.3. [Remote PC Code (Lenovo Legion)](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#43-remote-pc-code-lenovo-legion)
 
 ***
 
