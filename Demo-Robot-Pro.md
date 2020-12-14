@@ -60,21 +60,21 @@ Utilizzare il minijumper per cortocircuitare i cavi del fungo: collegare il mini
 
 Tirare su l'interruttore generale.
 
-### 2.1.3. Check Router
+### 2.1.3. Check Power
+
+Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
+
+### 2.1.4. Check Router
 
 Verificare che il Router sia acceso (vari led bianchi + led arancione/bianco in corrispondenza del cavo ethernet bianco che va al microcontrollore). Il cavo di alimentazione è difettoso, fare attenzione.
 
-### 2.1.4. Accendere il PC 
+### 2.1.5. Accendere il PC 
 
 Pigiare il pulsante grigio sotto l'interruttore generale. Verificare che i led della GPU si accendano e che la ventola del processore stia girando.
 
-### 2.1.5. Check Microcontroller
+### 2.1.6. Check Microcontroller
 
 Verificare che il micro stia funzionando: led rosso grande acceso, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
-
-### 2.1.6. Check Power
-
-Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
 
 ### 2.1.7. Check Drivers
 
