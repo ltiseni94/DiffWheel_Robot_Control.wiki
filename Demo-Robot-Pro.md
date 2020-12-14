@@ -134,7 +134,7 @@ Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
 ### 2.2.7. Spegnere
 
-Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale.
+Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale. **scollegare ricevitore joystick wireless**
 
 ***
 
