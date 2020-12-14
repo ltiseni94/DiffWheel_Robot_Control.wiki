@@ -1,33 +1,66 @@
+# Cosa bisogna portare
+
+* Robot, Copertura, Lampade
+
+* Monitor + Cavo HDMI lungo
+
+* Mouse e Tastiera Wireless
+
+* Caricabatterie Robot Pro (29,2 V, 20 A)
+
+* Multimetro
+
+* Set Brugole (almeno fino a M8)
+
+* Set di chiavi inglesi / Set con cricchetti + Inserti (almeno fino a M8) 
+
+***
+
 # Check dopo trasporto
 
 ***
 
-## Hardware ##
+## 1. Hardware ##
 
 Da eseguire appena arrivati sul posto:
 
-1. Utilizzare il minijumper per cortocircuitare i cavi del fungo: collegare il minijumper al connettore del fungo.
+### 1. Connect minijumper 
 
-2. Accendere interruttore generale.
+Utilizzare il minijumper per cortocircuitare i cavi del fungo: collegare il minijumper al connettore del fungo.
 
-3. Verificare che il Router sia acceso (vari led bianchi + led arancione in corrispondenza del cavo ethernet bianco che va al microcontrollore).
+### 2. Power ON
 
-4. Accendere il PC (pulsante sotto l'interruttore generale). Verificare che i led della GPU si accendano e che la ventola del processore stia girando.
+Tirare su l'interruttore generale.
 
-5. Verificare che il micro stia funzionando: led rosso grande lampeggiante, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
+### 3. Check Router
 
-6. Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
+Verificare che il Router sia acceso (vari led bianchi + led arancione in corrispondenza del cavo ethernet bianco che va al microcontrollore). Il cavo di alimentazione è difettoso, fare attenzione.
 
-7. Controllare che i driver siano accesi (luce verde fissa).
+### 4. Accendere il PC 
 
+Pigiare il pulsante grigio sotto l'interruttore generale. Verificare che i led della GPU si accendano e che la ventola del processore stia girando.
+
+### 5. Check Microcontroller
+
+Verificare che il micro stia funzionando: led rosso grande lampeggiante, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
+
+### 6. Check Power
+
+Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
+
+### 7. Check Drivers
+
+Controllare che i driver siano accesi (luce verde fissa).
 
 ***
 
-## Configurazione PC ##
+## 2. Configurazione PC e funzionalità di base
 
-1. Collegare ricevitore per mouse e tastiera wireless.
+### 1. Collegare ricevitore per mouse e tastiera wireless.
 
-2. Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione sia la seguente:
+### 2. Ethernet Connection
+
+Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione sia la seguente:
 
 > IP: 192.168.0.100
 
@@ -35,21 +68,27 @@ Da eseguire appena arrivati sul posto:
 
 > Gateway: 192.168.0.1
 
-3. Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato correttamente. Ci dovranno essere le due righe:
+### 3. bashrc
+
+Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato correttamente. Ci dovranno essere le due righe:
 
 `export ROS_MASTER_URI=http://192.168.0.100:11311`
 
 `export ROS_IP=192.168.0.100`
 
-4. Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
+### 4. Collegare Joystick wireless
 
-5. Aprire terminale (ctrl + alt + t) e digitare:
+Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
+
+### 5. Lanciare il robot
+
+Aprire terminale (ctrl + alt + t) e digitare:
 
 `$ roslaunch state_machine sm_startup.launch use_local_joy:=true`
 
 Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
-6. Provare le funzionalità di base:
+### 6. Provare le funzionalità di base.
 
 > **Tasto L1**: Abilita / Disabilita il robot
 
@@ -61,8 +100,87 @@ Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
 > **Levetta destra**: Movimento di **rotazione in place** del robot (in stato Joystick, asse left/right).
 
-7. Verificato che tutto funzioni, abbattere il terminale (ctrl + C) e spegnere il PC. Spegnere il robot dall'interruttore generale.
+**NB**: _Se a terminale ci fossero errori sul Joystick (scritte ROSSE) chiamatemi_
+
+### 7. Spegnere
+
+Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale.
 
 ***
 
 # Montaggio
+
+## 1. Lampade
+
+### 1. Rimuovere il minijumper
+
+Rimuovere il minijumper dal connettore del fungo.
+
+### 2. Posizionamento cavi camere
+
+Assicurarsi che i cavi USB-C delle camere siano uno davanti e uno dietro, con sufficiente capacità di movimento.
+
+### 3. Verso Lampade
+
+Verificare il verso di montaggio delle lampade. L'inverter NON deve stare sopra il computer.
+
+### 4. Controllare cavi schiacciati
+
+Controllare che non ci siano cavi che rimarrebbero schiacciati tra Bosch e Drivers.
+
+### 5. Controllare verso uscita switch lampade
+
+Prima di incastrare i Bosch: assicurarsi che lo switch manuale delle lampade (tondo, nero) esca da sotto le lampade verso il lato del pannello principale (dove è presente l'interruttore generale). 
+
+### 6. Collegamenti elettrici
+
+Prima di incastrare i Bosch avvicinare le lampade (inziando a sollevarle se necessario) ed effettuare i collegamenti elettrici:
+
+* Connettore potenza inverter.
+
+* Connettore del relay.
+
+Per non confondere i connettori, controllare che i termoretraibili usati siano identici. Ce ne sono 4:
+
+> 1. Celeste
+
+> 2. Giallo/Verde
+
+> 3. Giallo/Verde + Celeste
+
+> 4. Nero
+
+### 7. Montare Angolari
+
+Incastrare i profilati Bosch al telaio e montare i 4 angolari: appuntare a mano il dado nella vite a T. 
+
+_NB: Assicurarsi che il dado sia abbastanza lontano dal profilato così da poter utilizzare il cricchetto con inserto 13 per serrare bene._
+
+### 8. Check Switch Lampade
+
+Controllare che lo switch lampade sia circa vicino all'interruttore generale, a penzoloni.
+
+## 2. Copertura
+
+### 1. Sollevare la cover 
+Sollevare la cover e farla passare attraverso la piastra superiore delle lampade. Basta inclinare.
+
+### 2. Collegamenti
+
+Far scendere un po' la cover in modo che si possano fare i collegamenti rimasti:
+
+* 2 x Camere
+
+* 2 x Connettori fungo
+
+### 3. Posizionare la cover
+
+Far scendere la cover fino a che non tocca. Attenzione, potrebbe incastrarsi sui distanziali in basso.
+
+### 4. Collegare le viti M8 ai distanziali.
+
+Se la quarta vite non si riesce a collegare non importa.
+
+***
+
+# 
