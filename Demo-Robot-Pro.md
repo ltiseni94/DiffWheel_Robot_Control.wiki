@@ -108,7 +108,7 @@ Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato corretta
 
 ### 2.2.4. Collegare Joystick wireless
 
-Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
+Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale). Mode Input X (vedi retro joystick).
 
 ### 2.2.5. Lanciare il robot
 
