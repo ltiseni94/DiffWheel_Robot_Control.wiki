@@ -309,6 +309,8 @@ Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì.
 
 2. `$ roslaunch labo_pkg rviz.launch`
 
+Darà un errore su occupancy grid, ignorare.
+
 3. `$ rostopic echo /state_string`
 
 _NB: l'ultimo mostrerà i cambi di stato del robot ogniqualvolta lo si modifichi con il joystick._
