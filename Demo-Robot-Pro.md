@@ -1,4 +1,8 @@
+***
+
 # Cosa bisogna portare
+
+* Lenovo Legion
 
 * Monitor + Cavo HDMI lungo
 
@@ -108,6 +112,8 @@ Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chi
 
 # Montaggio
 
+***
+
 ## Lampade
 
 ### 1. Rimuovere il minijumper
@@ -158,6 +164,8 @@ _NB: Assicurarsi che il dado sia abbastanza lontano dal profilato così da poter
 
 Controllare che lo switch lampade sia circa vicino all'interruttore generale, a penzoloni.
 
+***
+
 ## Copertura
 
 ### 1. Sollevare la cover 
@@ -183,6 +191,8 @@ Se la quarta vite non si riesce a collegare non importa.
 
 # Start the demo!
 
+***
+
 ## Preliminary Checks
 
 ### 1. Power ON
@@ -198,6 +208,8 @@ Aprire terminale (ctrl + alt + T) e digitare:
 `$ ping 192.168.0.10`
 
 _NB: Se non funziona chiamare._
+
+***
 
 ## Robot Code
 
@@ -225,7 +237,9 @@ Funzionamento standard: SLAM. Argomenti opzionali:
 
 5. `roslaunch navigator manual_nav.launch`
 
-## Remote PC
+***
+
+## Remote PC (Lenovo Legion)
 
 ### 1. Connettersi alla rete: (TBD)
 
