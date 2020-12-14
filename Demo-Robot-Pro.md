@@ -1,6 +1,22 @@
 ***
 
-# Cosa bisogna portare
+# Indice
+
+## 1. [Cosa bisogna portare](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#cosa-bisogna-portare)
+
+### 1.1 []()
+
+### 1.2 []()
+
+## 2. [Check dopo trasporto](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#check-dopo-trasporto)
+
+## 3. [Montaggio](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#montaggio)
+
+## 4. [Start the Demo!](https://github.com/ltiseni94/DiffWheel_Robot_Control/wiki/Demo-Robot-Pro#start-the-demo)
+
+***
+
+# 1. Cosa bisogna portare
 
 * Lenovo Legion
 
@@ -18,51 +34,51 @@
 
 ***
 
-# Check dopo trasporto
+# 2. Check dopo trasporto
 
 ***
 
-## Hardware
+## 2.1. Hardware
 
 Da eseguire appena arrivati sul posto:
 
-### 1. Connect minijumper 
+### 2.1.1. Connect minijumper 
 
 Utilizzare il minijumper per cortocircuitare i cavi del fungo: collegare il minijumper al connettore del fungo.
 
-### 2. Power ON
+### 2.1.2. Power ON
 
 Tirare su l'interruttore generale.
 
-### 3. Check Router
+### 2.1.3. Check Router
 
 Verificare che il Router sia acceso (vari led bianchi + led arancione/bianco in corrispondenza del cavo ethernet bianco che va al microcontrollore). Il cavo di alimentazione è difettoso, fare attenzione.
 
-### 4. Accendere il PC 
+### 2.1.4. Accendere il PC 
 
 Pigiare il pulsante grigio sotto l'interruttore generale. Verificare che i led della GPU si accendano e che la ventola del processore stia girando.
 
-### 5. Check Microcontroller
+### 2.1.5. Check Microcontroller
 
 Verificare che il micro stia funzionando: led rosso grande acceso, 3 led piccoli (RGB) lampeggianti, porta ethernet che blinka.
 
-### 6. Check Power
+### 2.1.6. Check Power
 
 Verificare con il multimetro che alle morsettiere arrivino 12 V e 24 V.
 
-### 7. Check Drivers
+### 2.1.7. Check Drivers
 
 Controllare che i driver siano accesi (luce verde fissa).
 
 ***
 
-## Configurazione PC e funzionalità di base
+## 2.2. Configurazione PC e funzionalità di base
 
-### 1. Collegare periferiche
+### 2.2.1. Collegare periferiche
 
 Collegare ricevitore di mouse e tastiera wireless. Se si preferisce, collegare monitor HDMI. La porta HDMI è penzolante vicino all'interruttore generale.
 
-### 2. Ethernet Connection
+### 2.2.2. Ethernet Connection
 
 Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verificare che la configurazione (Manual) sia la seguente:
 
@@ -72,7 +88,7 @@ Controllare connessioni. La Wired Connection dovrebbe essere in funzione. Verifi
 
 > Gateway: 192.168.0.1
 
-### 3. bashrc
+### 2.2.3. bashrc
 
 Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato correttamente. Ci dovranno essere le due righe:
 
@@ -80,11 +96,11 @@ Verificare che il file .bashrc (percorso: home/.bashrc) sia configurato corretta
 
 `export ROS_IP=192.168.0.100`
 
-### 4. Collegare Joystick wireless
+### 2.2.4. Collegare Joystick wireless
 
 Collegare il ricevitore per il joystick bluetooth a una porta USB. Accendere il joystick (tasto centrale).
 
-### 5. Lanciare il robot
+### 2.2.5. Lanciare il robot
 
 Aprire terminale (ctrl + alt + T) e digitare:
 
@@ -92,7 +108,7 @@ Aprire terminale (ctrl + alt + T) e digitare:
 
 Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
-### 6. Provare le funzionalità di base.
+### 2.2.6. Provare le funzionalità di base.
 
 > **Tasto L1**: Abilita / Disabilita il robot
 
@@ -106,39 +122,39 @@ Si dovrebbe vedere a terminale che il robot è in stato **"Disabled"**
 
 **NB**: _Se a terminale ci fossero errori sul Joystick (scritte ROSSE) chiamatemi_
 
-### 7. Spegnere
+### 2.2.7. Spegnere
 
 Verificato che tutto funzioni, abbattere il processo a terminale (ctrl + C), chiudere tutto e spegnere il PC. Spegnere il robot dall'interruttore generale.
 
 ***
 
-# Montaggio
+# 3. Montaggio
 
 ***
 
-## Lampade
+## 3.1. Lampade
 
-### 1. Rimuovere il minijumper
+### 3.1.1. Rimuovere il minijumper
 
 Rimuovere il minijumper dal connettore del fungo.
 
-### 2. Posizionamento cavi camere
+### 3.1.2. Posizionamento cavi camere
 
 Assicurarsi che i cavi USB-C delle camere siano uno davanti e uno dietro, con sufficiente capacità di movimento.
 
-### 3. Verso Lampade
+### 3.1.3. Verso Lampade
 
 Verificare il verso di montaggio delle lampade. L'inverter NON deve stare sopra il computer.
 
-### 4. Controllare cavi schiacciati
+### 3.1.4. Controllare cavi schiacciati
 
 Controllare che non ci siano cavi che rimarrebbero schiacciati tra Bosch e Drivers.
 
-### 5. Controllare verso uscita switch lampade
+### 3.1.5. Controllare verso uscita switch lampade
 
 Prima di incastrare i Bosch: assicurarsi che lo switch manuale delle lampade (tondo, nero) esca da sotto le lampade verso il lato del pannello principale (dove è presente l'interruttore generale). 
 
-### 6. Collegamenti elettrici
+### 3.1.6. Collegamenti elettrici
 
 Prima di incastrare i Bosch avvicinare le lampade (inziando a sollevarle se necessario) ed effettuare i collegamenti elettrici:
 
@@ -156,24 +172,24 @@ Per non confondere i connettori, controllare che i termoretraibili usati siano i
 
 > 4. Nero
 
-### 7. Montare Angolari
+### 3.1.7. Montare Angolari
 
 Incastrare i profilati Bosch al telaio e montare i 4 angolari: appuntare a mano il dado nella vite a T. 
 
 _NB: Assicurarsi che il dado sia abbastanza lontano dal profilato così da poter utilizzare il cricchetto con inserto 13 per serrare bene._
 
-### 8. Check Switch Lampade
+### 3.1.8. Check Switch Lampade
 
 Controllare che lo switch lampade sia circa vicino all'interruttore generale, a penzoloni.
 
 ***
 
-## Copertura
+## 3.2. Copertura
 
-### 1. Sollevare la cover 
+### 3.2.1. Sollevare la cover 
 Sollevare la cover e farla passare attraverso la piastra superiore delle lampade. Basta inclinare.
 
-### 2. Collegamenti
+### 3.2.2. Collegamenti
 
 Far scendere un po' la cover in modo che si possano fare i collegamenti rimasti:
 
@@ -181,35 +197,35 @@ Far scendere un po' la cover in modo che si possano fare i collegamenti rimasti:
 
 * 2 x Connettori fungo
 
-### 3. Posizionare la cover
+### 3.2.3. Posizionare la cover
 
 Far scendere la cover fino a che non tocca. Attenzione, potrebbe incastrarsi sui distanziali in basso.
 
-### 4. Collegare le viti M8 ai distanziali.
+### 3.2.4. Collegare le viti M8 ai distanziali.
 
 Se la quarta vite non si riesce a collegare non importa.
 
 ***
 
-# Start the demo!
+# 4. Start the demo!
 
 ***
 
-## Preliminary Checks
+## 4.1. Preliminary Checks
 
-### 1. Power ON
+### 4.1.1. Power ON
 
-### 2. Check Fungo
+### 4.1.2. Check Fungo
 
 Il fungo dovrebbe avere un led rosso acceso. Verificare che fungando / sfungando non si spenga il PC.
 
 _NB: Se si spegne il PC, proseguire la demo con robot sfungato. Si potrà azionare il fungo ma in quel caso bisognerà poi rilanciare tutti i processi sul pc a bordo del robot._
 
-### 3. Check Ethernet
+### 4.1.3. Check Ethernet
 
 Ricontrollare che la rete sia connessa dai settings di Ubuntu perché il cavo di alimentazione router è difettoso.
 
-### 4. Ping MCU
+### 4.1.4. Ping MCU
 
 Aprire terminale (ctrl + alt + T) e digitare:
 
@@ -219,13 +235,13 @@ _NB: Se non funziona chiamare._
 
 ***
 
-## Robot Code
+## 4.2. Robot Code
 
-### 1. Aprire terminale
+### 4.2.1. Aprire terminale
 
 Aprire il terminale e preparare 5 finestre. Se siete in Terminator basta fare right click e premere "split horizontally" o "split vertically" per dividere un terminale in due terminali.
 
-### 2. Roslaunch
+### 4.2.2. Roslaunch
 
 Eseguire i launch files in quest'ordine, uno su ciascun terminale:
 
@@ -249,11 +265,11 @@ _NB: mettere uno spazio dopo ".launch" e scrivere uno o più dei precedenti argo
 
 ***
 
-## Remote PC Code (Lenovo Legion)
+## 4.3. Remote PC Code (Lenovo Legion)
 
 Sul Lenovo Legion, eseguire le seguenti operazioni:
 
-### 1. Connettersi alla rete: (TBD)
+### 4.3.1. Connettersi alla rete: (TBD)
 
 Settare l'indirizzo IP (Manual):
 
@@ -263,11 +279,11 @@ Settare l'indirizzo IP (Manual):
 
 > Gateway: 192.168.0.1
 
-### 2. Pingare robot
+### 4.3.2. Pingare robot
 
 `$ ping 192.168.0.100`
 
-### 3. bashrc
+### 4.3.3. bashrc
 
 Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì. Se non lo si vede premere ctrl + H). Assicurarsi che in fondo ci siano le due righe:
 
@@ -275,7 +291,7 @@ Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì.
 
 `export ROS_IP=192.168.0.120`
 
-### 4. roslaunch
+### 4.3.4. roslaunch
 
 **Collegare il joystick wired**. Aprire il terminale e dividerlo in 3 finestre. Eseguire nell'ordine:
 
@@ -287,17 +303,17 @@ Aprire il file .bashrc nel percorso "./home/" (aprire esplora risorse ed è lì.
 
 _NB: l'ultimo mostrerà i cambi di stato del robot ogniqualvolta lo si modifichi con il joystick._
 
-### 5. rviz
+### 4.3.5. rviz
 
 Se ci sono problemi con l'interfaccia in rviz chiamare.
 
-### 6. Mappare
+### 4.3.6. Mappare
 
 Utilizzare il joystick per muovere il robot all'interno dell'ambiente e fare la mappa.
 
 _NB: **L1** abilita, **levette** per muoversi. **Triangle/Y** per provare le lampade_
 
-### 7. Testare movimento auto
+### 4.3.7. Testare movimento auto
 
 1. Mettere il robot in stato **Auto**
 
