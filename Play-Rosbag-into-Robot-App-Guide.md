@@ -119,13 +119,15 @@ Create the launch file
 
 Now open the file and paste this code into it:
 
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
   <node pkg="tf2_ros" type="static_transform_publisher" name="map_to_odom_tf"
       args="0.0 0.0 0.0 0.0 0.0 0.0 map odom">
-  </node>  
+  </node>
   <node pkg="rosbag" type="play" name="player" output="screen" args="-r 2 -d 2 ~/catkin_ws/src/app_testing/records/odom_cam.bag"/>
 </launch>
+```
 
 At this point you should be able to play the rosbag and echo the published topics. To run the rosbag, open a new terminal session and type:
 
