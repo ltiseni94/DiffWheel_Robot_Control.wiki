@@ -93,4 +93,53 @@ Now build the package by rebuilding the workspace:
 
 Finally you should close your terminal session and open a new one to source your update to the catkin workspace, or you can source it manually (see Sec. 2)
 
-## 4. Create a Launch File
+## 4. Create the Launch File to run the rosbag
+
+Navigate into your brand new Ros package:
+
+`cd ~/catkin_ws/src/app_testing/`
+
+Create the **Records** directory, which is meant to store Ros Bag files:
+
+`mkdir records`
+
+Navigate into records and paste into it the rosbag file ("odom_cam.bag")
+
+Now get back to the app_testing package:
+
+`cd ~/catkin_ws/src/app_testing/`
+
+Create the **Launch** directory, which is meant to store Ros Launch files:
+
+`mkdir launch`
+
+Create the launch file
+
+`touch ./launch/play_rosbag.launch`
+
+Now open the file and paste this code into it:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="map_to_odom_tf"
+      args="0.0 0.0 0.0 0.0 0.0 0.0 map odom">
+  </node>  
+  <node pkg="rosbag" type="play" name="player" output="screen" args="-r 2 -d 2 ~/catkin_ws/src/app_testing/records/odom_cam.bag"/>
+</launch>
+
+At this point you should be able to play the rosbag and echo the published topics. To run the rosbag, open a new terminal session and type:
+
+`roslaunch app_testing play_rosbag`
+
+Note: type just a few characters and tab like-a-pro for auto-completion.
+
+To list all the published topics just type in another terminal tab:
+
+`rostopic list`
+
+To see the content of a given topic, type:
+
+`rostopic echo <topic-name>`
+
+Hope it worked!
+
